@@ -16,7 +16,7 @@ export default function Hero() {
           </h1>
 
           <p className="mb-10 text-[18px] leading-relaxed text-neutral-200 md:text-[21px]">
-            I build AI agents and the backend APIs around them. I&apos;ve completed Udacity&apos;s AWS Agent Engineer Nanodegree and I&apos;m finishing my BS in FinTech at MAJU (CGPA 3.87). Looking for an entry-level role.
+            I build AI agents and the backend APIs around them. I&apos;ve completed Udacity&apos;s AWS Agent Engineer Nanodegree and I&apos;m finishing my BS in FinTech at MAJU (CGPA 3.87). Open to Software Engineer and AI Engineer roles.
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
