@@ -135,7 +135,7 @@ function GridItem({ project }: { project: Project }) {
 }
 
 export default function ProjectsView({ projects }: { projects: Project[] }) {
-  const [view, setView] = useState<View>("list");
+  const [view, setView] = useState<View>("grid");
 
   useEffect(() => {
     const saved = localStorage.getItem(STORAGE_KEY);
