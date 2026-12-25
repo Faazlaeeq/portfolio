@@ -10,7 +10,7 @@ import { Technology } from "../types/Technology";
 
 export async function getProjects(): Promise<Project[]> {
   return createClient(clientConfig).fetch(
-    groq`*[_type == "project"] | order(_createdAt asc){
+    groq`*[_type == "project"] | order(_createdAt desc){
        _id,
       _createdAt,
       title,
@@ -80,7 +80,7 @@ export async function getNextProject(slug: string): Promise<{
         "alt": image.alt,
         content
       },
-      "nextProject": *[_type == "project" && _createdAt > *[_type == "project" && slug.current == $slug][0]._createdAt] | order(_createdAt asc)[0]{
+      "nextProject": *[_type == "project" && _createdAt < *[_type == "project" && slug.current == $slug][0]._createdAt] | order(_createdAt desc)[0]{
         _id,
         _createdAt,
         title,
