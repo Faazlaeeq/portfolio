@@ -21,7 +21,7 @@ export default function ProfileInfo() {
           </h2>
         </div>
         <p className="text-[19px] leading-[40px] text-[#666] md:text-[22px] lg:max-w-[50%]">
-          I am a Software Engineer with specialized hands-on expertise in Autonomous Agentic AI. Graduating with an Associate Degree in Software Development (CGPA 3.88, Magna Cum Laude) and completing my BS in Financial Technology (CGPA 3.87) at MAJU, I pair rigorous academic training with practical delivery—including certified Nanodegree training as a Future AWS Agent Engineer, remote mobile engineering at Rubikkube, and 10+ freelance projects on Upwork with a 5.0 rating. I am actively seeking a Software Engineer, AI Engineer, or Backend Engineer role where I can apply autonomous multi-agent systems (CrewAI, LangChain, AWS Bedrock) and reliable API backends (FastAPI, Node.js, .NET, SQL) to create business impact and grow within an engineering team.
+          I am a Software Engineer with specialized hands-on expertise in Autonomous Agentic AI. Graduating with an Associate Degree in Software Development (CGPA 3.88, Magna Cum Laude) and completing my BS in Financial Technology (CGPA 3.87) at MAJU, I pair rigorous academic training with practical delivery—including certified Nanodegree training as a Future AWS Agent Engineer, mobile engineering at Rubikkube, and 10+ freelance projects on Upwork with a 5.0 rating. I am actively seeking a Software Engineer, AI Engineer, or Backend Engineer role where I can apply autonomous multi-agent systems (CrewAI, LangChain, AWS Bedrock) and reliable API backends (FastAPI, Node.js, .NET, SQL) to create business impact and grow within an engineering team.
         </p>
       </FadeUp>
     </section>

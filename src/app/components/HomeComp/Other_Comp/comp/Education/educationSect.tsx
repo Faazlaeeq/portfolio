@@ -49,7 +49,7 @@ export const VERIFIED_EDUCATION: VerifiedEntry[] = [
 export const VERIFIED_WORK: VerifiedEntry[] = [
   {
     _id: "rubikkube",
-    name: "Mobile Application Developer (Remote)",
+    name: "Mobile Application Developer",
     title:
       "Rubikkube · Engineered cross-platform Flutter/Dart apps, Bloc state management, Firebase backend integration, push notifications & REST APIs.",
     date: "Jul 2024 – Apr 2025",
@@ -69,7 +69,7 @@ export const VERIFIED_WORK: VerifiedEntry[] = [
   },
   {
     _id: "10pearls-shine",
-    name: "Data Science Virtual Intern",
+    name: "Data Science Intern",
     title:
       "10Pearls Shine · Exploratory data analysis, feature engineering, and predictive modeling using Python, Pandas, and Scikit-Learn.",
     date: "Oct 2024",
