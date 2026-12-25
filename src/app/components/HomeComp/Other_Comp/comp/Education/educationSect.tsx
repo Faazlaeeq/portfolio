@@ -61,7 +61,7 @@ export const VERIFIED_WORK: VerifiedEntry[] = [
     _id: "freelance-swe",
     name: "Freelance Software Engineer (Full-Stack & AI)",
     title:
-      "Upwork & Fiverr · 10+ client projects delivered with 100% 5.0 rating; engineered custom desktop software (C#, .NET, SQL Server) for local gold refining lab, web applications & AI integrations.",
+      "Upwork & Fiverr · 60+ client projects delivered with 100% 5.0 rating; engineered custom desktop software (C#, .NET, SQL Server) for local gold refining lab, web applications & AI integrations.",
     date: "2022 – Present",
     type: "work",
     images: ["/logos/upwork-logo.png", "/logos/fiverr-logo.png"],
